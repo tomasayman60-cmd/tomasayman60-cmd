@@ -1,241 +1,367 @@
-# 👋 Hi, I'm Thomas Ayman Awad
 
-<p align="center">
-  <img src="./assets/github-banner.png" alt="Thomas Ayman Awad - Network & DevOps Engineer" width="100%" />
-</p>
+<div align="center">
 
-<h3 align="center">
-  Communication & Electronics Engineer | Network & DevOps Enthusiast
-</h3>
+<img src="assets/profile-banner.png" width="100%" alt="Thomas Ayman Awad | Network & DevOps Engineer"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/thomas-ayman-awad/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:tomasa.aiman.awad@donboscocairo.org">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/tomasayman60-cmd">
-    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+# Hi, I'm Thomas Ayman Awad 👋
+
+### Network & DevOps Engineer | Communication & Electronics Engineer
+
+**Linux • Networking • Cloud Computing • Infrastructure Automation**
+
+<a href="https://www.linkedin.com/in/thomas-ayman-awad/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:tomasa.aiman.awad@donboscocairo.org">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/tomasayman60-cmd">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 🖥️ SYSTEM.INFO
 
-I'm **Thomas Ayman Awad**, a Communication & Electronics Engineering graduate with a strong passion for **Networking, Cloud Computing, DevOps, and Infrastructure Automation**.
+<table>
+<tr>
+<td width="45%" align="center">
 
-I enjoy understanding how systems work behind the scenes — from network communication and Linux administration to cloud infrastructure, containerization, monitoring, and automation.
+### VISUAL.MAP
 
-I combine my engineering background with practical technical projects and teaching experience as an **Instructor & Class Coordinator at Don Bosco Salesian Institute**.
+<img src="assets/thomas-pointcloud.png" width="300" alt="Thomas Ayman Awad"/>
+
+`MODE: POINT CLOUD`
+
+</td>
+<td width="55%">
+
+### PROFILE.SH --LIVE
+
+```yaml
+Name: Thomas Ayman Awad
+Role: Network & DevOps Engineer
+Education: Communication & Electronics
+Location: Cairo, Egypt
+
+Current_Position:
+  Technical Instructor
+  Don Bosco Salesian Institute
+
+Specializations:
+  - Networking
+  - Linux Administration
+  - Cloud Infrastructure
+  - DevOps & Automation
+  - Monitoring & Observability
+
+Career_Goal:
+  Network / Cloud Architect
+
+Status: Open to Opportunities
+```
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🐧 POWERED BY LINUX
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png" width="110" alt="Linux Tux"/>
+
+**Build • Automate • Monitor • Scale**
+
+</div>
+
+---
+
+## 👨‍💻 WHOAMI
+
+I'm a **Communication & Electronics Engineering graduate** with a strong passion for **Networking, Linux, Cloud Computing, and DevOps Engineering**.
+
+I enjoy designing infrastructure, understanding how networks communicate, automating repetitive operations, and building reliable systems.
+
+My engineering background combines electrical systems, electronics, programming, networking, and practical cloud infrastructure projects.
+
+Currently, I work as a **Technical Instructor & Class Coordinator at Don Bosco Salesian Institute**, teaching programming, electronics, logic design, and communication systems.
 
 - 🎓 B.Sc. in Communication & Electronics Engineering.
-- 🏆 Graduation project awarded **High Excellent**.
-- 🌐 Interested in Network Engineering, Cloud Infrastructure & DevOps.
-- 🐧 Working with Linux, AWS, Docker, Terraform & Python.
-- 📊 Building monitoring and automation solutions.
-- 👨‍🏫 Technical Instructor at Don Bosco.
-- 📍 Cairo, Egypt.
-- 🎯 Career Goal: Grow into a Network / Cloud Architect.
-
-> "I believe in learning by building, understanding by experimenting, and improving by solving real-world problems."
+- 🏆 Graduation project awarded High Excellent.
+- 🐧 Interested in Linux and infrastructure engineering.
+- ☁️ Hands-on experience with AWS, Docker and Terraform.
+- 📊 Monitoring with Prometheus and Grafana.
+- 🐍 Python scripting and infrastructure automation.
+- 🌐 Networking, routing and switching fundamentals.
+- 🎯 Working toward Network and Cloud Architecture.
 
 ---
 
-## 🛠️ Technical Skills & Technologies
+## 🛠️ TECHNICAL.SKILLS
 
-### 🌐 Networking
-<p>
-  <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/IPv4%20%26%20Subnetting-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Routing%20%26%20Switching-1F6FEB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/VLAN%20Fundamentals-0A9396?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Network%20Troubleshooting-264653?style=for-the-badge" />
-</p>
+<div align="center">
 
-- Network fundamentals and TCP/IP communication.
-- IPv4 addressing and subnetting.
-- Routing and switching fundamentals.
-- Ethernet, MAC addressing and VLAN concepts.
-- Network troubleshooting fundamentals.
-- CCNA topics and practical networking exercises.
+### Cloud & DevOps
 
-### ☁️ Cloud & DevOps
+<img src="https://skillicons.dev/icons?i=linux,aws,docker,terraform,prometheus,grafana,bash,git,github,python&perline=5"/>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,aws,docker,terraform,prometheus,grafana,python,bash,git,github" />
-</p>
+### Programming & Engineering
 
-| Area | Technologies & Skills |
+<img src="https://skillicons.dev/icons?i=cpp,c,mysql,matlab,arduino,vscode&perline=6"/>
+
+</div>
+
+### 🌐 NETWORKING
+
+```text
+[ NETWORK ENGINEERING ]
+
++ TCP/IP and OSI Model
++ IPv4 Addressing & Subnetting
++ Routing & Switching Fundamentals
++ Ethernet & MAC Addressing
++ VLAN Concepts
++ Network Troubleshooting
++ Network Infrastructure Fundamentals
++ CCNA Studies and Practical Labs
+```
+
+### 🐧 LINUX & SYSTEM ADMINISTRATION
+
+```text
+[ LINUX ADMINISTRATION ]
+
++ Linux / RHEL Fundamentals
++ Linux Command Line
++ File Systems & Permissions
++ Users & Groups
++ Process and Service Management
++ Bash Scripting
++ System Troubleshooting
+```
+
+### ☁️ CLOUD & DEVOPS
+
+| Technology | Practical Focus |
 |---|---|
-| Cloud | AWS EC2, VPC, IAM, Security Groups |
-| Infrastructure as Code | Terraform |
-| Containers | Docker, Docker Compose |
-| Operating Systems | Linux, RHEL, Bash |
-| Monitoring | Prometheus, Grafana |
-| Automation | Python, Boto3, Bash |
-| Version Control | Git, GitHub |
-| Metrics & Observability | Prometheus Client, System Metrics |
-
-**Things I have worked on:**
-- Deploying web applications on AWS EC2.
-- Building AWS network infrastructure using Terraform.
-- Creating and managing Docker images and containers.
-- Monitoring infrastructure using Prometheus and Grafana.
-- Collecting system metrics using Python and `psutil`.
-- Writing Python automation scripts with Boto3.
-- Working with VPCs, public and private subnets, and security groups.
-- Exploring infrastructure optimization and automated resource management.
-
-### 💻 Programming & Engineering
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,mysql,matlab,arduino" />
-</p>
-
-- Python & C++.
-- SQL fundamentals.
-- Embedded Systems & Microcontrollers.
-- Digital and Analog Electronics.
-- PLC Fundamentals.
-- Electrical Power Distribution.
-- MATLAB / Simulink.
-- AutoCAD.
+| AWS | EC2, VPC, IAM, Security Groups |
+| Terraform | Infrastructure as Code |
+| Docker | Images, Containers, Docker Compose |
+| Python | Automation Scripts, Boto3 |
+| Prometheus | Metrics Collection and Monitoring |
+| Grafana | Monitoring Dashboards |
+| Linux | Administration and Bash |
+| Git / GitHub | Version Control |
+| Kubernetes | Currently Learning |
+| CI/CD | Currently Developing Skills |
+| Ansible | Currently Learning |
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 FEATURED.PROJECTS
 
-### ☁️ 1. Cloud Optimization & DevOps Automation
+### ☁️ 01 — CLOUD OPTIMIZATION & DEVOPS AUTOMATION
 
-**My main DevOps project**
+**Main DevOps Project**
 
-A cloud-based web application infrastructure designed to monitor resource utilization, automate infrastructure operations, and improve cloud resource efficiency.
+A cloud infrastructure project focused on deploying, monitoring, and optimizing a containerized web application.
 
 **Technologies:**
-`AWS` `Docker` `Terraform` `Python` `Boto3` `Prometheus` `Grafana`
 
-**Key implementations:**
+`AWS` `EC2` `VPC` `Docker` `Terraform` `Python` `Boto3` `Prometheus` `Grafana`
+
+**Implemented Work:**
+
 - Deployed a web application on AWS EC2.
-- Designed AWS VPC architecture with public and private subnets.
-- Containerized the application using Docker.
-- Provisioned infrastructure using Terraform.
-- Integrated Prometheus and Grafana for monitoring.
-- Developed Python-based metrics exporters.
-- Collected CPU usage, temperature, and active-user metrics.
-- Worked on automation concepts for cloud resource optimization.
+- Designed cloud networking with public and private subnets.
+- Provisioned AWS resources using Terraform.
+- Containerized the application with Docker.
+- Integrated Prometheus and Grafana monitoring.
+- Built a Python metrics exporter.
+- Collected CPU usage and application metrics.
+- Explored automated cloud resource optimization.
 
-🔗 **Repository:** [Online Course Website](https://github.com/tomasayman60-cmd/online-course-website-)
+**Architecture:**
+
+```text
+             INTERNET
+                |
+                v
+          AWS CLOUD / VPC
+                |
+          PUBLIC SUBNET
+                |
+            EC2 INSTANCE
+                |
+        +-------+-------+
+        |               |
+     DOCKER          MONITORING
+        |               |
+   WEB APPLICATION   PROMETHEUS
+                        |
+                     GRAFANA
+
+Terraform --> Infrastructure
+Python    --> Metrics & Automation
+Boto3     --> AWS Operations
+```
+
+🔗 [View Cloud Optimization Project](https://github.com/tomasayman60-cmd/online-course-website-)
 
 ---
 
-### 🌐 2. Networking & Infrastructure Labs
+### 🌐 02 — NETWORKING & INFRASTRUCTURE LABS
 
-A practical learning portfolio focused on understanding network infrastructure and communication between devices.
+A practical networking learning portfolio focused on understanding and configuring communication between network devices.
 
 **Topics:**
-`TCP/IP` `IPv4` `Subnetting` `Routing` `Switching` `Ethernet`
 
-**Areas of practice:**
-- IP addressing and subnet calculations.
-- Understanding MAC addresses and ARP.
-- Router-to-router communication.
-- Routing and switching fundamentals.
-- Network architecture and troubleshooting scenarios.
+- IP Addressing and Subnetting
+- TCP/IP Networking
+- Routing and Switching Fundamentals
+- Router-to-Router Communication
+- VLAN Concepts
+- Network Troubleshooting
+- Network Architecture
 
-🔗 [Explore My GitHub Repositories](https://github.com/tomasayman60-cmd?tab=repositories)
+**Technologies:**
+
+`Cisco Networking` `TCP/IP` `IPv4` `Routing` `Switching`
+
+🔗 [Explore Networking Repositories](https://github.com/tomasayman60-cmd?tab=repositories)
 
 ---
 
-### 🔐 3. Password-Protected Electronic Safe
+### 🔐 03 — PASSWORD-PROTECTED ELECTRONIC SAFE
 
-A digital logic project implementing a secure electronic safe using EEPROM memory and logic gates without relying on a microcontroller.
-
-**Technologies:**
-`Digital Logic` `EEPROM` `Logic Gates` `Electronics`
+A digital logic security project developed using EEPROM memory and logic gates.
 
 **Features:**
-- Password verification using EEPROM.
-- Limited password attempts.
-- Secondary access code mechanism.
-- Lockout logic after unsuccessful attempts.
 
----
-
-### 🚨 4. Personalized Alarm System
-
-A C++ project designed to implement a personalized alarm system with user-controlled functionality.
+- Password Verification
+- EEPROM-Based Logic
+- Limited Login Attempts
+- Secondary Access Code
+- Lockout Mechanism
+- No Microcontroller Required
 
 **Technologies:**
-`C++` `Programming` `Embedded Systems`
+
+`EEPROM 28C16` `Digital Logic` `Logic Gates`
 
 ---
 
-### ⚙️ 5. Industrial Biscuit Dough Manufacturing Machine
+### ⚙️ 04 — INDUSTRIAL BISCUIT DOUGH MACHINE
 
-An engineering project involving the electrical design and control documentation of an industrial biscuit dough manufacturing machine.
+An electrical engineering project involving the design and documentation of an industrial manufacturing machine.
+
+**Engineering Work:**
+
+- Three-Phase Power Distribution
+- Electrical Control Design
+- PLC Concepts
+- Classic Control
+- Power Factor Correction
+- Earthing Calculations
+- Electrical Protection
 
 **Technologies:**
-`Electrical Power` `PLC` `Classic Control` `Power Factor Correction`
 
-**Work included:**
-- Electrical control system design.
-- PLC control concepts.
-- Power factor correction calculations.
-- Earthing calculations.
-- Three-phase electrical supply design.
+`Electrical Power` `PLC` `Classic Control` `Industrial Automation`
 
 ---
 
-## 📚 Currently Learning & Improving
+### 🚨 05 — PERSONALIZED ALARM SYSTEM
 
-I'm continuously expanding my knowledge in:
+A C++ programming project focused on implementing an alarm system using programming fundamentals and logical control.
 
-- Advanced Networking & CCNA preparation.
-- CCNP Routing & Switching concepts.
-- Linux System Administration.
-- Kubernetes and container orchestration.
-- CI/CD pipelines.
-- Ansible and infrastructure automation.
-- Advanced AWS and Cloud Architecture.
+**Technologies:**
+
+`C++` `Programming` `Problem Solving`
 
 ---
 
-## 📊 GitHub Statistics
+## 💼 PROFESSIONAL.EXPERIENCE
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tomasayman60-cmd&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tomasayman60-cmd&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+### 👨‍🏫 Technical Instructor & Class Coordinator
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tomasayman60-cmd&theme=tokyonight&hide_border=true" />
-</p>
+**Don Bosco Salesian Institute | 2024 – Present**
+
+- Teaching programming, electronics and communication systems.
+- Explaining technical and engineering concepts.
+- Developing educational exercises and practical activities.
+- Supporting students in technical learning.
+
+### ⚡ Electrical Team Leader
+
+**Smart Team Robotics | 2025 – 2026**
+
+- Participated in an inter-university robotics competition.
+- Led electrical-team activities.
+- Supported technical coordination and engineering work.
+
+### 🔌 Freelance Technical Work
+
+**Electrical Power Distribution | 2020 – 2024**
+
+- Worked on electrical distribution-related tasks.
+- Applied electrical engineering and power-system knowledge.
 
 ---
 
-## 🤝 Let's Connect!
+## 📚 CURRENTLY.LEARNING
 
-I'm open to opportunities in:
+```bash
+thomas@devops:~$ cat learning-roadmap.txt
+
+[IN PROGRESS] CCNA Review
+[PLANNED]     CCNP Routing & Switching
+[IN PROGRESS] Linux Administration
+[LEARNING]    Kubernetes
+[LEARNING]    CI/CD Pipelines
+[LEARNING]    Ansible
+[DEVELOPING]  Advanced AWS Skills
+[DEVELOPING]  Python Automation
+```
+
+---
+
+## 📊 GITHUB.STATISTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=tomasayman60-cmd&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tomasayman60-cmd&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+
+<img src="https://streak-stats.demolab.com?user=tomasayman60-cmd&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🤝 LET'S.CONNECT
+
+I'm currently interested in opportunities as a:
 
 - Junior Network Engineer
 - Junior DevOps Engineer
-- Cloud / Infrastructure Engineer
-- IT Infrastructure & System Administration
+- Cloud Infrastructure Engineer
+- Linux / System Administrator
 
-I'm always interested in collaborating on technical projects, learning new technologies, and solving challenging engineering problems.
+I enjoy working with technology, learning from experienced engineers, and building practical solutions to real engineering problems.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/thomas-ayman-awad/">
-    <img src="https://img.shields.io/badge/LinkedIn-Thomas_Ayman_Awad-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/tomasayman60-cmd">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>Build. Automate. Monitor. Improve.</b><br/>
-  <i>Always learning. Always building. Always moving forward.</i>
-</p>
+### BUILD. AUTOMATE. MONITOR. IMPROVE.
+
+**Always Learning | Always Building | Always Improving**
+
+<a href="https://www.linkedin.com/in/thomas-ayman-awad/">
+  <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+</div>
